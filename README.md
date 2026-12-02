@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/0070-climbing-stairs) |
+| [0258-add-digits](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/0258-add-digits) |
 | [0509-fibonacci-number](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/0509-fibonacci-number) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [3524-find-x-value-of-array-i](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/3524-find-x-value-of-array-i) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/0067-add-binary) |
+| [0258-add-digits](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/0258-add-digits) |
 ## Memoization
 |  |
 | ------- |
@@ -105,4 +107,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/0509-fibonacci-number) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
