@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/0070-climbing-stairs) |
+| [0202-happy-number](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/0258-add-digits) |
 | [0509-fibonacci-number](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/0509-fibonacci-number) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/0088-merge-sorted-array) |
+| [0202-happy-number](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/0202-happy-number) |
 ## Segment Tree
 |  |
 | ------- |
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/0202-happy-number) |
 | [1096-brace-expansion-ii](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/1096-brace-expansion-ii) |
 ## String
 |  |
@@ -112,4 +115,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/0258-add-digits) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/DHRUVAA04/leetcode-Solutions/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
